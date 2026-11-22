@@ -9,7 +9,7 @@ namespace Winche.KeycloakClient.Tests;
 
 public class KeycloakWebhookServiceTests
 {
-    private const string Url = "https://api-staging.paranote.net/webhooks/keycloak";
+    private const string Url = "https://api.example.com/webhooks/keycloak";
 
     [Fact]
     public async Task ExistingWebhookMatchingConfiguration_IsLeftInPlace()
